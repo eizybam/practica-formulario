@@ -1,0 +1,55 @@
+.campo-input,
+.textInput,
+.campo-select,
+.campo-textarea {
+    margin: 10px;
+    padding: 5px 5px;
+    border: 1px solid rgb(146, 145, 145);
+    border-radius: 4px;
+}
+
+.textInput:required {
+    border-color: orangered;
+}
+
+.campo-input:focus,
+.textInput:focus,
+.campo-select:focus,
+.campo-textarea:focus {
+    outline: none;
+    border-color: #1e90ff;
+    background-color: #f0f8ff;
+}
+
+.campo-input:valid,
+.textInput:valid,
+.campo-select:valid {
+    border-color: #2e8b57;
+}
+
+.campo-input:invalid,
+.textInput:invalid,
+.campo-select:invalid {
+    border-color: #dc143c;
+}
+
+.campo-check:checked {
+    accent-color: #1e90ff;
+}
+
+.boton-enviar {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    background-color: #1e90ff;
+    color: #fff;
+    cursor: pointer;
+}
+
+.boton-enviar:hover {
+    background-color: #1873cc;
+}
+
+.boton-enviar:active {
+    background-color: #135ca3;
+}
